@@ -1,0 +1,43 @@
+NG FOCUSGUARD V5.0 — GENUINE DESKTOP UI REDESIGN
+
+The previous refresh did not make a substantial enough visual change. V5.0 changes the desktop launcher structure:
+- Removes the old fixed left sidebar layout.
+- Adds a horizontal top navigation bar.
+- Uses a large two-line welcome panel and distinct session-control panel.
+- Adds three concise feature tiles.
+- Reorganizes quick-start instructions and live activity into a new bottom row.
+- Updates website and guide version labels to V5.0.
+- Retains the existing FocusGuard gesture/speech engine and its matching navy/cyan camera HUD.
+
+UPDATE YOUR EXISTING PROJECT
+1. Close both the FocusGuard launcher and camera window.
+2. Make a backup copy of your current project folder.
+3. Extract this ZIP into a NEW folder first.
+4. Copy these items from the extracted folder into your existing project folder, replacing the old files:
+   - NG_FocusGuard_Launcher.py
+   - ng_focusguard.py
+   - README_FIRST.txt
+   - docs (the entire folder)
+5. Keep your existing .venv folder. Keep your existing requirements.txt if you have already installed all the dependencies. If you have package/import errors, compare it with the provided requirements.txt and only reinstall if necessary.
+6. Start the redesigned launcher from your existing project folder:
+   py -3.11 NG_FocusGuard_Launcher.py
+
+The new launcher has a horizontal top bar (no old vertical left sidebar), a large welcome panel, a right-side session control card, feature tiles, quick-start guidance and a live activity stream.
+
+CAMERA CONTROLS
+- Index finger: move Windows pointer.
+- Thumb + index pinch: left click.
+- Two fingers: scroll.
+- Open palm: pause normal pointer control / cancel a pending voice draft.
+- Fist: resume pointer control / confirm a pending voice draft.
+- Ctrl+Alt+Shift+D: begin dictation after selecting a text field.
+- Ctrl+Alt+Shift+Enter: commit a pending draft after context verification.
+- Ctrl+Alt+Shift+X: discard a pending draft.
+- Q or ESC in the camera window: quit.
+
+NOTES
+- The website is a static showcase and cannot control a visitor's Windows mouse.
+- The local Python desktop controller performs webcam tracking and pointer control.
+- Speech audio is sent to Google's online speech-recognition endpoint after dictation is activated. Avoid passwords or private content.
+- Do not disable Windows Smart App Control to run downloaded files. Ask IT support if your device blocks a script.
+- This is a prototype; verify behavior on the target PC before demonstrating it.

@@ -1,0 +1,6 @@
+numpy==1.26.4
+mediapipe==0.10.21
+PyAutoGUI
+pyperclip
+SpeechRecognition==3.14.3
+PyAudio==0.2.14
